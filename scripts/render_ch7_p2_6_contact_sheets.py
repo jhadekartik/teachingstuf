@@ -1,0 +1,75 @@
+"""
+Render 1 representative still frame per slide across all 6 parts of Class 7 Maths (Part-II) Chapter 6
+via ai-video-editor/scripts/render.py --stills, and composite 6 contact sheets:
+  ch7_p2_6_part{1..6}_stills.png
+into the artifact directory for mandatory pre-render inspection!
+"""
+
+import json, math, subprocess
+from pathlib import Path
+from PIL import Image, ImageDraw
+
+ROOT = Path("/Users/jhadekartik/Downloads/animationonpeaks")
+VIDEOS_DIR = ROOT / "video_code_projects/Class 7"
+RENDER_PY = ROOT / "ai-video-editor/scripts/render.py"
+ART_DIR = Path("/Users/jhadekartik/.gemini/antigravity/brain/3d6c1e72-f86c-4340-a0e6-7e61ccc88d4a")
+
+
+def get_dur(mp4: Path) -> float:
+    return float(subprocess.check_output(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=noprint_wrappers=1:nokey=1", str(mp4)]
+    ).decode().strip())
+
+
+def render_part_contact_sheet(pnum: int):
+    vdir = VIDEOS_DIR / f"maths7_p2_ch6_part{pnum}_16x9"
+    slides = json.loads((vdir / "slides_meta.json").read_text())
+    cut_dur = get_dur(vdir / "cut.mp4")
+
+    times = []
+    for s in slides:
+        times.append(round(min(cut_dur - 0.5, max(s["t0"] + 0.5, s["t1"] - 0.4)), 2))
+    if slides and slides[0].get("hookEnd", 0) > 1.5:
+        times.insert(0, round(slides[0]["t0"] + slides[0]["hookEnd"] * 0.65, 2))
+
+    times = sorted(set(times))
+    times_arg = ",".join(f"{t:.2f}" for t in times)
+    stills_dir = vdir / "stills"
+    if stills_dir.exists():
+        for old in stills_dir.glob("still_*.png"):
+            old.unlink()
+
+    subprocess.run(
+        ["python3", str(RENDER_PY), str(vdir), "--height", "720", "--stills", times_arg],
+        check=True,
+    )
+
+    imgs = sorted(stills_dir.glob("still_*.png"))
+    assert len(imgs) >= len(slides), f"Part {pnum}: rendered {len(imgs)} stills for {len(slides)} slides"
+
+    cols = 2
+    rows = math.ceil(len(imgs) / cols)
+    tw, th = 640, 360
+    pad = 12
+    header_h = 44
+    sheet = Image.new("RGB", (cols * tw + (cols + 1) * pad, header_h + rows * th + (rows + 1) * pad), (10, 12, 18))
+    draw = ImageDraw.Draw(sheet)
+    draw.text((16, 14), f"CLASS 7 MATHS (PART-II) CH 6 • PART {pnum} ALL FRAMES ({len(slides)} Slides, {len(imgs)} Stills)", fill=(251, 191, 36))
+
+    for i, img_path in enumerate(imgs):
+        im = Image.open(img_path).resize((tw, th), Image.Resampling.LANCZOS)
+        r, c = divmod(i, cols)
+        x = pad + c * (tw + pad)
+        y = header_h + pad + r * (th + pad)
+        sheet.paste(im, (x, y))
+        draw.rectangle([x, y, x + tw - 1, y + th - 1], outline=(56, 189, 248), width=2)
+
+    out_path = ART_DIR / f"ch7_p2_6_part{pnum}_stills.png"
+    sheet.save(out_path)
+    print(f"Saved contact sheet: {out_path} ({sheet.width}x{sheet.height})", flush=True)
+
+
+if __name__ == "__main__":
+    for p in range(1, 7):
+        render_part_contact_sheet(p)

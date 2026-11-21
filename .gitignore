@@ -1,0 +1,32 @@
+# Secrets & Credentials (NEVER COMMIT)
+.secrets/
+*.token.json
+*client_secret*.json
+.instagram_config.json
+.instagram_published.json
+.env
+.env.*
+
+# Heavy Media & Generated Outputs
+videos/
+video_code_projects/
+cache_tts_*/
+assets/
+app/
+notes/
+gdrive_audit_report.json
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.zip
+*.tar.gz
+
+# Runtimes & Caches
+.local_env/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
