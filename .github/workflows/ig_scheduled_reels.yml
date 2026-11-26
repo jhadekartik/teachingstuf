@@ -1,0 +1,42 @@
+name: Scheduled Instagram Reels (@angenzwadi)
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-scheduled-reels
+  cancel-in-progress: false
+
+jobs:
+  post-due-reels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ffmpeg for ffprobe duration check
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Post due Instagram Reels
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: '17841473300023824'
+        run: python3 scripts/ig_scheduled_poster.py --run-due --ci
+
+      - name: Commit updated queue state
+        run: |
+          if ! git diff --quiet scripts/ig_schedule_queue.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add scripts/ig_schedule_queue.json
+            git commit -m "chore: update IG scheduled reels queue state"
+            git push
+          fi

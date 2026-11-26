@@ -16,6 +16,7 @@ app/
 notes/
 gdrive_audit_report.json
 *.mp4
+!ig_scheduled_videos/*.mp4
 *.mov
 *.mkv
 *.mp3
