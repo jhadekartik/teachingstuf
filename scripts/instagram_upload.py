@@ -144,6 +144,64 @@ def upload_reel(video_path, caption, cfg, video_url=None, thumb_offset_ms=None):
     return pub_res
 
 
+def get_page_token(user_tok, page_id=None):
+    url = f"https://graph.facebook.com/{API_VER}/me/accounts?fields=id,name,access_token&access_token={urllib.parse.quote(user_tok)}"
+    pages = api_req(url).get("data", [])
+    for p in pages:
+        if not page_id or p["id"] == str(page_id):
+            return p["id"], p["access_token"]
+    raise RuntimeError("No accessible Facebook Page found for user token.")
+
+
+def upload_fb_reel(video_path, caption, cfg):
+    """Upload a local MP4 Reel to the linked Facebook Page via Graph API v21.0 video_reels."""
+    user_tok = cfg["access_token"]
+    page_id, page_tok = get_page_token(user_tok, cfg.get("page_id"))
+    file_size = os.path.getsize(video_path)
+
+    # 1. Start upload session
+    start_url = f"https://graph.facebook.com/{API_VER}/{page_id}/video_reels"
+    start_res = api_req(
+        start_url,
+        data=urllib.parse.urlencode({"upload_phase": "start", "access_token": page_tok}).encode(),
+        method="POST",
+    )
+    video_id = start_res["video_id"]
+    upload_url = start_res["upload_url"]
+    print(f"Created FB Reel session {video_id}, uploading {file_size / (1024*1024):.1f} MB...")
+
+    # 2. Upload binary MP4 to rupload.facebook.com
+    import subprocess
+    res_curl = subprocess.run([
+        "curl", "--http1.1", "-sS", "-X", "POST", upload_url,
+        "-H", f"Authorization: OAuth {page_tok}",
+        "-H", "offset: 0",
+        "-H", f"file_size: {file_size}",
+        "-H", "Expect:",
+        "--data-binary", f"@{video_path}",
+    ], capture_output=True, text=True, check=True)
+    up_res = json.loads(res_curl.stdout)
+    if not up_res.get("success"):
+        raise RuntimeError(f"FB rupload failed: {up_res}")
+
+    # 3. Finish & Publish
+    fin_res = api_req(
+        start_url,
+        data=urllib.parse.urlencode({
+            "upload_phase": "finish",
+            "video_id": video_id,
+            "video_state": "PUBLISHED",
+            "description": caption,
+            "access_token": page_tok,
+        }).encode(),
+        method="POST",
+    )
+    if not fin_res.get("success"):
+        raise RuntimeError(f"FB video_reels finish failed: {fin_res}")
+    print("Published FB Reel! Video ID:", video_id)
+    return {"id": video_id, "success": True}
+
+
 def load_cfg():
     cfg = json.load(open(CFG_PATH)) if os.path.exists(CFG_PATH) else {}
     if os.environ.get("IG_ACCESS_TOKEN"):

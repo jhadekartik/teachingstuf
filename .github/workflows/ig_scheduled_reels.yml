@@ -25,10 +25,11 @@ jobs:
       - name: Install ffmpeg for ffprobe duration check
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
-      - name: Post due Instagram Reels
+      - name: Post due Instagram & Facebook Reels
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: '17841473300023824'
+          FB_PAGE_ID: '1352798294592886'
         run: python3 scripts/ig_scheduled_poster.py --run-due --ci
 
       - name: Commit updated queue state

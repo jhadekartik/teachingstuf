@@ -94,7 +94,11 @@ def run_due(ci=False):
     now = datetime.datetime.now(IST)
     tok = os.environ.get("IG_ACCESS_TOKEN", "").strip()
     if tok:
-        ig_cfg = {"access_token": tok, "ig_user_id": os.environ.get("IG_USER_ID", "17841473300023824").strip()}
+        ig_cfg = {
+            "access_token": tok,
+            "ig_user_id": os.environ.get("IG_USER_ID", "17841473300023824").strip(),
+            "page_id": os.environ.get("FB_PAGE_ID", "1352798294592886").strip(),
+        }
     else:
         ig_cfg = json.load(open(ig_up.CFG_PATH))
     posted_now = 0
@@ -108,16 +112,24 @@ def run_due(ci=False):
             if not vpath.exists():
                 print(f"[SKIP MISSING] {vpath}", flush=True)
                 continue
-            print(f"[IG POSTING] {item['scheduled_ist']} | {item['id']}...", flush=True)
+            print(f"[IG+FB POSTING] {item['scheduled_ist']} | {item['id']}...", flush=True)
             for attempt in range(4):
                 try:
                     res = ig_up.upload_reel(video_path=str(vpath), caption=item["caption"], cfg=ig_cfg)
                     ig_id = res.get("id") if isinstance(res, dict) else str(res)
+                    fb_id = item.get("facebook_video_id")
+                    try:
+                        fb_res = ig_up.upload_fb_reel(video_path=str(vpath), caption=item["caption"], cfg=ig_cfg)
+                        fb_id = fb_res.get("id") if isinstance(fb_res, dict) else str(fb_res)
+                    except Exception as fb_err:
+                        print(f"  [FB WARN] {item['id']} FB upload skipped/error: {fb_err}", flush=True)
                     item["status"] = "posted"
                     item["instagram_media_id"] = ig_id
+                    if fb_id:
+                        item["facebook_video_id"] = fb_id
                     posted_now += 1
                     qpath.write_text(json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8")
-                    print(f"  [IG LIVE] {item['id']} -> {ig_id}", flush=True)
+                    print(f"  [LIVE] {item['id']} -> IG:{ig_id} | FB:{fb_id}", flush=True)
                     time.sleep(8)
                     break
                 except Exception as e:
