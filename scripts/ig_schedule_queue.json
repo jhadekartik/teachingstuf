@@ -1,185 +1,5 @@
 [
   {
-    "id": "b8_u7_c7p1_spider_box",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c7p1_spider_box.mp4",
-    "caption": "3D Spider Box: Shortest Path to the Fly!\n\nA spider crawls on a 6×4×4 box from corner A to opposite corner B.\nShortest path = √100 = 10 cm (Not 14 cm!)\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T09:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c7p1_third_side_range",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c7p1_third_side_range.mp4",
-    "caption": "Two Sides Are 4cm & 7cm: Find 3rd Side Range!\n\nIf a triangle has sides 4 cm, 7 cm, and x cm, what values can x take?\n3 cm < x < 11 cm  (e.g. 4, 5, 6, 7, 8, 9, 10 cm!)\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T09:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c7p2_sack_scale",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c7p2_sack_scale.mp4",
-    "caption": "Crack the Sack & Stone Scale Puzzle!\n\n2 equal rice sacks + 5 kg stone balance 17 kg. Weight of 1 sack?\nEach rice sack weighs x = 6 kg!\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T09:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c7p2_mind_mistake",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c7p2_mind_mistake.mp4",
-    "caption": "Why -7 Flips to +7 Across '='!\n\nSolve 3x - 7 = 14 without falling into the sign-flip trap.\nx = 7!  (Check: 3(7) - 7 = 21 - 7 = 14 OK!)\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T15:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c7p2_function_machine",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c7p2_function_machine.mp4",
-    "caption": "Run the Function Machine Backwards!\n\nInput x -> [× 3] -> [+ 4] -> Output 25. Find x!\nInput x = 7!  (Check: 7 × 3 + 4 = 25)\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T15:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c7p2_magic_number",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c7p2_magic_number.mp4",
-    "caption": "Why This Number Trick ALWAYS Gives 5!\n\nThink of n. Double it, add 10, halve it, subtract n. Result = ?\nn CANCELS OUT completely -> ALWAYS 5!\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T18:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c8_crosspath_garden",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c8_crosspath_garden.mp4",
-    "caption": "Garden Crosspaths: Don't Double-Count Center!\n\n2m wide crosspaths cut a 20m × 10m garden. Find total path area.\nTotal Crosspath Area = 56 m² (Always subtract overlap!)\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T18:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c8_rhombus_diagonals",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c8_rhombus_diagonals.mp4",
-    "caption": "Why Rhombus Area = 1/2 × d₁ × d₂!\n\nPack a rhombus with diagonals d₁, d₂ inside a d₁ × d₂ rectangle.\nArea of Rhombus = 1/2 × d₁ × d₂!\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T18:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c8_m2_to_cm2",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c8_m2_to_cm2.mp4",
-    "caption": "Why 1 m² = 10,000 cm² (NOT 100 cm²!)\n\nConvert 1 square metre (1m × 1m) into square centimetres.\n1 m² = 10,000 cm²  (4 zeroes, NOT 2!)\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T21:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b8_u7_c10_distance_formula",
-    "batch": "Batch_8_Unit7",
-    "video": "ig_scheduled_videos/b8_u7_c10_distance_formula.mp4",
-    "caption": "Distance Between (1, 2) & (4, 6) = 5!\n\nFind distance between A(1, 2) and B(4, 6) using a right triangle.\nd = √(9 + 16) = √25 = 5 units!\n\n#Class7Maths #NCERT #MathsReels #MathsTricks #jhadekartik",
-    "scheduled_ist": "2026-11-29T21:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_01_sss_compass",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_01_sss_compass.mp4",
-    "caption": "Build a Triangle with ONLY a Compass! SSS Construction (5, 6, 7 cm)\n\nDraw base BC = 7 cm, swing 5 cm arc from B and 6 cm arc from C — they cross at A! Locked by SSS.\n\n#Triangles #SSSConstruction #CompassConstruction #Class7Maths #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-30T09:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_02_sas_protractor",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_02_sas_protractor.mp4",
-    "caption": "SAS Triangle Construction: Trap the 60° Angle! | Geometry\n\nDraw base BC = 6 cm, make 60° at B, cut BA = 5 cm, and join AC — unique triangle locked by SAS!\n\n#Triangles #SASConstruction #Class7Maths #Geometry #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-30T09:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_03_asa_two_angles",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_03_asa_two_angles.mp4",
-    "caption": "ASA Trap: Can a Triangle Have 100° and 90° Angles?\n\n100° + 90° = 190° (greater than 180°)! The two rays spread apart and NEVER meet — no triangle exists!\n\n#ASA #TriangleTrap #Geometry #Class7Maths #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-30T09:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_04_rhs_right_tri",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_04_rhs_right_tri.mp4",
-    "caption": "RHS Right Triangle Construction: 90°, Hypotenuse 5 cm, Side 3 cm\n\nDraw leg BC = 3 cm, erect 90° at B, swing 5 cm hypotenuse arc from C — 3-4-5 right triangle locked by RHS!\n\n#RHS #RightTriangle #GeometryConstruction #Class7Maths #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-30T15:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_05_isosceles_angles",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_05_isosceles_angles.mp4",
-    "caption": "Why Equal Sides Mean Equal Angles! Isosceles Mirror Fold Proof\n\nFold isosceles ΔABC (AB = AC) down midpoint M: ΔABM ≅ ΔACM by SSS, so ∠B = ∠C by CPCT!\n\n#IsoscelesTriangle #CPCT #GeometryProof #Class7Maths #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-30T15:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_06_equilateral_60",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_06_equilateral_60.mp4",
-    "caption": "Build a Perfect 60° Equilateral Triangle with 2 Circles!\n\nDraw two circles of radius AB centered at A and B. Where they meet at C, all 3 sides equal AB and every angle is 60°!\n\n#EquilateralTriangle #Euclid #CompassConstruction #Class7Maths #MathsReels",
-    "scheduled_ist": "2026-11-30T18:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_07_angle_bisector",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_07_angle_bisector.mp4",
-    "caption": "Slice ANY Angle in Exact Half with a Compass! Angle Bisector Proof\n\nSwing arc cutting P and Q, then equal arcs from P and Q meeting at R. ΔBPR ≅ ΔBQR by SSS!\n\n#AngleBisector #CompassConstruction #Geometry #Class7Maths #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-30T18:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_08_construct_90_60_30",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_08_construct_90_60_30.mp4",
-    "caption": "Build 60°, 30° and 15° Angles WITHOUT a Protractor! Compass Only\n\nFirst arc step gives 60°, bisect once for 30°, bisect again for 15° — pure compass magic!\n\n#CompassAngles #60Degree #30Degree #15Degree #Geometry #Class7Maths #MathsReels",
-    "scheduled_ist": "2026-11-30T18:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_09_copy_angle_parallel",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_09_copy_angle_parallel.mp4",
-    "caption": "Draw a Parallel Line Using Only a Compass! (Z-Angle Copy)\n\nDraw a transversal through P and copy ∠A at P as an Alternate Interior (Z) angle — guaranteed parallel!\n\n#ParallelLines #CompassConstruction #AlternateAngles #Class7Maths #MathsReels",
-    "scheduled_ist": "2026-11-30T21:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
-    "id": "b5_tc_10_construct_75_105",
-    "batch": "Batch_5_TriConst",
-    "video": "ig_scheduled_videos/b5_tc_10_construct_75_105.mp4",
-    "caption": "Exam PYQ: Construct 75° and 105° Angles with Only a Compass!\n\nMark 60°, 90°, and 120° first. Bisect (60°, 90°) for 75° and bisect (90°, 120°) for 105°!\n\n#75DegreeAngle #105DegreeAngle #CompassConstruction #ExamPYQ #Class7Maths #MathsReels",
-    "scheduled_ist": "2026-11-30T21:00:00+05:30",
-    "status": "pending",
-    "instagram_media_id": null
-  },
-  {
     "id": "b6_c8_ch1_cube_ending_digits",
     "batch": "Batch_6_Class8",
     "video": "ig_scheduled_videos/b6_c8_ch1_cube_ending_digits.mp4",
@@ -255,20 +75,92 @@
     "facebook_video_id": "1035492736287547"
   },
   {
-    "id": "b6_c8_ch7_area_trapezium",
-    "batch": "Batch_6_Class8",
-    "video": "ig_scheduled_videos/b6_c8_ch7_area_trapezium.mp4",
-    "caption": "Trapezium Area Formula Proof in 10 Seconds: 1/2(a + b)h | Class 8\n\nFlip an identical trapezium 180° and snap — you get a parallelogram with base (a + b) and height h!\n\nClass 8 Maths • Chapter 7: Area\n#Class8Maths #TrapeziumArea #Mensuration #NCERT #MathsReels",
+    "id": "c7_ch7_s01_equilateral_compass",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s01_equilateral_compass.mp4",
+    "caption": "Draw a PERFECT 60° Equilateral Triangle with ONLY a Compass! 🤯📐\n\nNo protractor needed — swing two equal 4 cm arcs from A and B and watch Euclid’s 3D proof lock every angle at 60°!\n\n📌 Save this for your Class 7 Maths exam & follow @angenzwadi for daily 3D Maths proofs!\n\n#Class7Maths #NCERT #CBSE #GeometryTricks #CompassConstruction #MathsReels #IndianStudents #StudyReels",
     "scheduled_ist": "2026-11-28T21:00:00+05:30",
     "status": "pending",
     "instagram_media_id": null
   },
   {
-    "id": "b6_c8_p2_ch4_cyclic_quad",
-    "batch": "Batch_6_Class8",
-    "video": "ig_scheduled_videos/b6_c8_p2_ch4_cyclic_quad.mp4",
-    "caption": "Why Opposite Angles of a Cyclic Quadrilateral = 180°! Class 8 Pt 2\n\nCenter angle = 2 × circle angle! So 2∠A + 2∠C = 360°, which gives ∠A + ∠C = 180°!\n\nClass 8 Maths Part-II • Chapter 4: Exploring Geometric Themes\n#Class8Maths #CyclicQuadrilateral #CircleTheorems #NCERT #MathsReels",
-    "scheduled_ist": "2026-11-28T21:00:00+05:30",
+    "id": "c7_ch7_s02_3_4_5_right_tri",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s02_3_4_5_right_tri.mp4",
+    "caption": "Why 3, 4, 5 ALWAYS Makes a Perfect 90° Corner! 📐🔥\n\nSee how a 4 cm arc from A and a 5 cm arc from B intersect at the exact 90° right angle!\n\n📌 Save this for exam revision & follow @angenzwadi for daily 3D Maths proofs!\n\n#Class7Maths #NCERT #CBSE #RightTriangle #Pythagoras #Geometry #MathsReels #StudyReels",
+    "scheduled_ist": "2026-11-29T09:00:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s03_triangle_ineq_2_3_6",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s03_triangle_ineq_2_3_6.mp4",
+    "caption": "90% of Students Get Trapped Here! Can Sides 2, 3, 6 cm Form a Triangle? 😱❌\n\n2 + 3 = 5 < 6 — the two arcs fall short and NEVER meet! Watch the live 3D proof.\n\n📌 Share with a classmate & follow @angenzwadi for daily 3D Maths hacks!\n\n#Class7Maths #NCERT #CBSE #TriangleInequality #ExamTrap #MathsReels #IndianStudents",
+    "scheduled_ist": "2026-11-29T13:30:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s04_tent_tree_pole",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s04_tent_tree_pole.mp4",
+    "caption": "Real-Life Geometry Puzzle: Can a 3m & 4m Rope Hold an 8m Pole? 🏕️📐\n\n3 + 4 = 7 < 8! That is why Triangle Inequality works in real engineering too.\n\n📌 Save this & follow @angenzwadi for visual 3D Maths!\n\n#Class7Maths #NCERT #CBSE #RealLifeMaths #Geometry #MathsReels #StudyTips",
+    "scheduled_ist": "2026-11-29T18:00:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s05_increasing_order_hack",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s05_increasing_order_hack.mp4",
+    "caption": "1-Second Exam Hack: Check ANY Triangle Without Drawing! ⚡📐\n\nCheck ONLY (smallest + middle > largest)! Stop wasting time checking all 3 pairs in exams.\n\n📌 Save this 1-second trick & follow @angenzwadi!\n\n#Class7Maths #NCERT #CBSE #MathsTricks #ExamHack #FastMaths #MathsReels",
+    "scheduled_ist": "2026-11-29T21:00:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s06_3_circle_cases",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s06_3_circle_cases.mp4",
+    "caption": "Touch, Gap, or Cross? Master All 3 Circle Rules in 30 Seconds! ⭕✨\n\nOnly ONE case (r₁ + r₂ > d) creates a real triangle — watch all 3 cases animate live!\n\n📌 Save this for revision & follow @angenzwadi!\n\n#Class7Maths #NCERT #CBSE #Circles #GeometryProof #MathsReels #IndianStudents",
+    "scheduled_ist": "2026-11-30T09:00:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s07_third_side_range",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s07_third_side_range.mp4",
+    "caption": "Most Asked Exam Question: Sides Are 4 cm & 7 cm — Find the 3rd Side Range! 🎯📐\n\nAlways sits between (7 - 4) and (7 + 4) → 3 cm < x < 11 cm!\n\n📌 Save this exam formula & follow @angenzwadi!\n\n#Class7Maths #NCERT #CBSE #ExamPYQ #TriangleRange #MathsReels #StudyReels",
+    "scheduled_ist": "2026-11-30T12:00:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s08_100_90_impossible",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s08_100_90_impossible.mp4",
+    "caption": "Why Can’t a Triangle Have 100° and 90° Angles? Watch the Rays Spread Apart! 🚨📐\n\n100° + 90° = 190° > 180° — the two sides diverge forever and never meet!\n\n📌 Share with a friend & follow @angenzwadi!\n\n#Class7Maths #NCERT #CBSE #AngleSumProperty #Geometry #MathsReels",
+    "scheduled_ist": "2026-11-30T15:30:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s09_obtuse_altitude_outside",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s09_obtuse_altitude_outside.mp4",
+    "caption": "Shocking Exam Fact: Can a Triangle’s Height Fall OUTSIDE the Triangle? 😱📐\n\nYes! In every obtuse triangle, extend the base and drop the 90° altitude outside.\n\n📌 Save this so you never lose marks & follow @angenzwadi!\n\n#Class7Maths #NCERT #CBSE #Altitude #ObtuseTriangle #MathsReels #StudyReels",
+    "scheduled_ist": "2026-11-30T18:30:00+05:30",
+    "status": "pending",
+    "instagram_media_id": null
+  },
+  {
+    "id": "c7_ch7_s10_exterior_angle_sum",
+    "batch": "Class7_Part1_Ch7_3D_IGSafe",
+    "video": "ig_scheduled_videos/c7_ch7_s10_exterior_angle_sum.mp4",
+    "caption": "Why Exterior Angle = Sum of Opposite Interior Angles! 3D Visual Proof 🔥📐\n\nSee the parallel-line Z & F angles snap into place in 3D — never memorize blindly again!\n\n📌 Save & follow @angenzwadi for daily 3D Maths!\n\n#Class7Maths #NCERT #CBSE #ExteriorAngle #GeometryProof #MathsReels",
+    "scheduled_ist": "2026-11-30T21:00:00+05:30",
     "status": "pending",
     "instagram_media_id": null
   }
